@@ -4,6 +4,47 @@
      version="2.0">
     <channel>
         <item>
+            <title>Version 0.1.349</title>
+            <pubDate>Thu, 17 Dec 2026 21:37:17 +0000</pubDate>
+            <sparkle:version>377</sparkle:version>
+            <sparkle:shortVersionString>0.1.349</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Answering LinkedIn posts, end to end</h3>
+<ul>
+<li><b>Find the posts.</b> Scroll your feed, click <i>Harvest posts on screen</i> in the extension, and the career posts land in Today under "Posts to answer" &mdash; each one saying why it is there, in the phrase that matched.</li>
+<li><b>The first comment never sells.</b> No book, no Alberto, no workshop, no call. The person has not asked you for anything, so the comment ends with the sympathy and stops.</li>
+<li><b>When they answer, you have something to say back.</b> A reply or a reaction puts them in "They answered you", and the draft this time carries one offer of help &mdash; whichever of the book, Alberto, a workshop or a free discovery call actually fits what they said. Open to anyone who wants support.</li>
+<li><b>Your edits teach the next draft.</b> What you changed, and why, goes into the next comment the app writes.</li>
+<li>Nothing posts itself. Draft, read, edit, post it yourself.</li>
+</ul>
+
+<h3>Messages</h3>
+<ul>
+<li>A LinkedIn reply you send now says whether it actually went out &mdash; pending, sending, sent, or failed with the reason &mdash; as a line under the message rather than a card beside it.</li>
+<li>A message the agent cannot send stops knocking after five tries instead of retrying forever.</li>
+</ul>
+
+<h3>Marketing</h3>
+<ul>
+<li>Sixty-eight December posts, running the book from values through to the offer.</li>
+<li>A post that has scrolled out of the feed can still be reached through its author's recent activity.</li>
+</ul>
+
+<h3>Elsewhere</h3>
+<ul>
+<li>Emails can be archived, and the list opens on this week.</li>
+<li>Two windows, so you can work in two places at once.</li>
+<li>A file someone sent you can be opened and saved.</li>
+<li>A lead's conversation stays put while the queue scrolls behind it.</li>
+</ul>]]></description>
+            <enclosure
+                url="https://github.com/AMCreativeCoach/amcreativecrm-updates/raw/main/releases/AM Creative CRM-v0.1.349.zip"
+                length="40470142"
+                type="application/octet-stream"
+                sparkle:edSignature="pXuQaXHTpe+2BZhGzEpeLYG3CxlvuRlLlZAv0svcuBgae/5ZiJoWLOpKqkeqs9F8naX3+yX+IsyJ5FeAxP1XAg==" />
+        </item>
+
+        <item>
             <title>Version 0.1.348</title>
             <pubDate>Mon, 09 Nov 2026 16:53:38 +0000</pubDate>
             <sparkle:version>376</sparkle:version>
